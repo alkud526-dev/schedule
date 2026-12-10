@@ -15,7 +15,7 @@ jobs:
         with:
           gradle-version: 8.7
       - name: Unzip project
-        run: unzip -q Schedule9A.zip
+        run: unzip -q "Schedule9A (1).zip"
       - name: Build
         working-directory: Schedule9A
         run: gradle assembleDebug --no-daemon
